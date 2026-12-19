@@ -1,7 +1,9 @@
 :root { --ink:#2b2b2b; --muted:#6b6b6b; --accent:#7a8f6a; --bg:#faf8f4; }
 * { box-sizing: border-box; }
-body { margin:0; font-family: Georgia, "Times New Roman", serif; color:var(--ink); background:var(--bg); line-height:1.6; }
-.hero { text-align:center; padding:6rem 1.5rem 3rem; border-bottom:1px solid #e6e1d8; }
+body { margin:0; font-family: Georgia, "Times New Roman", serif; color:var(--ink); background:#5a6a7a url(background.jpg) center/cover fixed no-repeat; line-height:1.6; }
+.card { max-width:46rem; margin:2rem auto; background:rgba(250,248,244,.93); border-radius:10px; box-shadow:0 10px 40px rgba(0,0,0,.35); overflow:hidden; }
+@media (max-width:600px) { .card { margin:0; border-radius:0; } body { background-attachment:scroll; } }
+.hero { text-align:center; padding:4rem 1.5rem 3rem; border-bottom:1px solid #e6e1d8; }
 .eyebrow { text-transform:uppercase; letter-spacing:.2em; font-size:.85rem; color:var(--muted); margin:0; }
 h1 { font-size:clamp(2.5rem,8vw,4.5rem); font-weight:400; margin:.5rem 0; }
 h1 span, footer span { color:var(--accent); font-style:italic; }
