@@ -5,16 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Our Wedding · June 26, 2027</title>
+  <meta name="theme-color" content="#1d4735">
+  <link rel="icon" href="monogram.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Instrument+Serif&amp;family=Montserrat:wght@500;600&amp;display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="card">
-  <header class="hero">
+  <!-- Boxes cycle through 3 outlines (notched, double, frame) and 2 colors (green, terracotta), so all 6 are unique -->
+  <div class="suite">
+  <header class="card green notched hero">
     <p class="eyebrow">We're getting married</p>
-    
-    <h1>Andrew <span>&amp;</span> Charles</h1>
+    <h1>Charles <span class="script">and</span> Andrew</h1>
     <p class="when">Saturday, June 26, 2027</p>
-    <p class="where">The Penny · San Luis Obispo, California</p>
+    <p class="dots" aria-hidden="true">···</p>
+    <p class="where"><span class="script">The Penny</span> San Luis Obispo, California</p>
+    <img class="monogram" src="monogram.svg" alt="" width="76" height="76">
     <nav>
       <a href="#details">Details</a>
       <a href="#schedule">Schedule</a>
@@ -25,8 +32,8 @@
   </header>
 
   <main>
-    <section id="details">
-      <h2>The Details</h2>
+    <section id="details" class="card terracotta double">
+      <h2><span class="script">The</span> Details</h2>
       <p>Join us on <strong>Saturday, June 26, 2027</strong> at
         <strong>The Penny</strong> in San Luis Obispo.
         Formal invitations with all the details are on their way.</p>
@@ -34,7 +41,7 @@
          href="https://www.google.com/maps/search/?api=1&amp;query=The+Penny+San+Luis+Obispo+CA">Open in Maps</a></p>
     </section>
 
-    <section id="schedule">
+    <section id="schedule" class="card green frame">
       <h2>Schedule</h2>
       <!-- TODO: fill in real times -->
       <ul class="timeline">
@@ -44,28 +51,28 @@
       </ul>
     </section>
 
-    <section id="travel">
-      <h2>Travel &amp; Stay</h2>
+    <section id="travel" class="card terracotta notched">
+      <h2><span class="script">Travel</span> &amp; Stay</h2>
       <p>San Luis Obispo is about three hours from both Los Angeles and San Francisco.
         Hotel suggestions and parking info will be added here soon.</p>
     </section>
 
-    <section id="rsvp">
-      <h2>RSVP</h2>
+    <section id="rsvp" class="card green double">
+      <h2><span class="script">Please</span> Respond</h2>
       <!-- TODO: link to an RSVP form (e.g. Google Form) so responses never live in this public repo -->
       <p>RSVP details are coming with your invitation.</p>
     </section>
 
-    <section id="faq">
+    <section id="faq" class="card terracotta frame">
       <h2>FAQ</h2>
       <details><summary>What should I wear?</summary><p>TBD</p></details>
-      <details><summary>Can I bring a guest?</summary><p>Your invitation will include +1 metadata.</p></details>
+      <details><summary>Can I bring a guest?</summary><p>Your invitation will provide the number of seats reserved for you.</p></details>
       <details><summary>Are kids welcome?</summary><p>Your invitation names each guest we're able to host, and we hope you'll understand that we can't accommodate additional guests.</p></details>
     </section>
   </main>
 
-  <footer>
-    <p>Andrew <span>&amp;</span> Charles · June 26, 2027</p>
+  <footer class="card green solid">
+    <p>Charles <span>&amp;</span> Andrew · June 26, 2027</p>
     <p class="oss">Find a typo or an issue? <a href="https://github.com/yabberyabber/wedding-website" target="_blank" rel="noopener">Submit a PR</a> or fork this repo.</p>
   </footer>
   </div>
